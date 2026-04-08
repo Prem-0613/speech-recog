@@ -1,0 +1,7 @@
+openai-whisper
+gradio
+sounddevice
+numpy
+fastapi==0.112.2
+uvicorn
+python-multipart
